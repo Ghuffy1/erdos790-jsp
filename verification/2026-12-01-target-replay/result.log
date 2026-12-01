@@ -1,0 +1,4 @@
+Source 0a69771b18df655fe47af2d5fb78a7d125fcd5f0. Fresh kernel replay of 18 audit targets and their referenced dependencies.
+Artifacts: audited-artifacts.
+Fresh kernel accepted all 18 submitted audit targets and 109794 total theorems in their referenced closure (138511 declarations). No unexpected axioms.
+Exit 0 after 2144.83 seconds.
