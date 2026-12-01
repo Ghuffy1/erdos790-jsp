@@ -1,0 +1,8 @@
+2026-12-01T21:11:33.568116+00:00
+Selected source 0a69771b18df655fe47af2d5fb78a7d125fcd5f0
+Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+4283 tracked Lean and build-input files are in the identical Git tree of the public pin and previous audit.
+Reusing compiled artifacts from the audited source and pinned dependencies.
+Command: leanchecker --fresh -v Erdos790JSP.StatementBridge
+replaying Erdos790JSP.StatementBridge with --fresh
+Exit 0 after 5826.16 seconds.
